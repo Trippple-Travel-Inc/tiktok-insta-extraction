@@ -743,9 +743,9 @@ wheels = [
 
 [[package]]
 name = "yt-dlp"
-version = "2026.12.7.232651.dev0"
+version = "2026.12.8.232658.dev0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/fb/4b/2dc1a1366000dfa8eb5227ac779395fc322916e0957efcedb826736f2994/yt_dlp-2026.12.7.232651.dev0.tar.gz", hash = "sha256:1f732c78ecb588d203f88b135668913a4f4cdea5cb6e7d47c8853f1c387a55d7", size = 3067585, upload-time = "2026-12-07T23:32:27.17Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/72/87/f52852d9dc1fd35d04997b73f26ebe86bc9a5f0dd3da58f05054aadeae54/yt_dlp-2026.12.8.232658.dev0.tar.gz", hash = "sha256:9f148bb17d0eed7be34a3e02a1dbc22425a9c76176c9d73f296c56bc5d3ec7e0", size = 3068099, upload-time = "2026-12-08T23:31:55.709Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fa/d7/a5cf421a50719b113aa636a4876efedd79213ec80d755245f165e65b9ffe/yt_dlp-2026.12.7.232651.dev0-py3-none-any.whl", hash = "sha256:59cf90942e8fa3fbeab53280068ab4175fb0e123b5db50c0d2b72a30d2675b83", size = 3200285, upload-time = "2026-12-07T23:32:24.752Z" },
+    { url = "https://files.pythonhosted.org/packages/38/6e/86a39c8fdcda497a00d4fd2cd303264f7ed9221fcc0fdff6e4da6e5bf16a/yt_dlp-2026.12.8.232658.dev0-py3-none-any.whl", hash = "sha256:b6c81cd59febf5ba84e969001ee0a6275dc29d56a4a911e0b0d74d59a622aa09", size = 3200464, upload-time = "2026-12-08T23:31:53.287Z" },
 ]
